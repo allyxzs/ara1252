@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "name": "Coffee 500g",
+      "current": 24.9,
+      "target": 27.9,
+      "units": 410
+    },
+    {
+      "name": "Olive oil",
+      "current": 39.9,
+      "target": 39.9,
+      "units": 180
+    },
+    {
+      "name": "Granola",
+      "current": 16.5,
+      "target": 19.9,
+      "units": 260
+    }
+  ]
+}
